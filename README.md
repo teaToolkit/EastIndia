@@ -15,6 +15,8 @@ East India needs a Windows PC with Hyper-V enabled, running Windows 11 Pro or En
    msiexec /i EastIndiaDesktop-<version>.msi IMAGEFOLDER=M:\eastindia
    ```
 
+A test can also drive a Windows PC that already exists, without Hyper-V. For that, install `EastIndiaStandaloneGuest-<version>.msi` from the Releases page on that PC. It installs East India's guest service and desktop helper alone, and [Driving an existing Windows PC](docs/standalone-guest.md) describes how to use it.
+
 To run the command line on Linux, such as in a Docker sandbox on the same PC, download `endia-linux-x64` from the same Releases page.
 
 ## Documentation
@@ -23,6 +25,7 @@ To run the command line on Linux, such as in a Docker sandbox on the same PC, do
 |---|---|
 | [Using East India](docs/using-eastindia.md) | Installing the service and using it: building and layering images, deploying one machine or many, working inside running machines, controlling the desktop and taking screenshots, with two complete walkthroughs. Written for people and for AI agents. |
 | [Testing Windows applications](docs/testing-windows-apps.md) | Testing a Windows service, desktop program or tray program on real Windows, including several talking over a network. |
+| [Driving an existing Windows PC](docs/standalone-guest.md) | Installing East India Standalone Guest on a Windows PC that already exists, and driving that PC from a test that runs on it, without the East India service or Hyper-V. |
 | [Windows app testing sample](samples/windows-app-testing/) | The complete working example that the testing guide uses: a Windows service, a desktop program and a tray program, an image recipe, a Compose file and `run-tests.sh`. |
 
 ## Client libraries
