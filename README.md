@@ -39,4 +39,6 @@ A test runner can call East India's API directly instead of running `endia`.
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE).
+The East India programs on the Releases page are under the [East India licence terms](https://eastindia.tech/licence/). They are free for personal use, education, non-commercial open-source projects, and organisations with fewer than 250 employees and less than US$10 million in annual revenue. Other organisations and government bodies need a paid seat for each person who uses East India: see [Pricing](https://eastindia.tech/pricing/).
+
+The documentation and samples in this repository are under the MIT licence. See [LICENSE](LICENSE).
